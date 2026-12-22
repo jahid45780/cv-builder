@@ -1,0 +1,6 @@
+{
+  "name": "CareerForge CRM",
+  "description": "Enterprise-grade CV Builder and Career Management CRM platform with decoupled Next.js frontend and Express/PostgreSQL/Prisma backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
